@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" />
+  <EntityRelationship Name="business_unit_cr1f8_departamento" />
+  <EntityRelationship Name="business_unit_cr1f8_recurso" />
+  <EntityRelationship Name="business_unit_cr1f8_solicitudderecurso" />
+  <EntityRelationship Name="cr1f8_solicitudderecurso_DepartamentoSolicitante_cr1f8_departamento" />
+  <EntityRelationship Name="cr1f8_solicitudderecurso_RecursoSolicitado_cr1f8_recurso" />
+  <EntityRelationship Name="lk_cr1f8_departamento_createdby" />
+  <EntityRelationship Name="lk_cr1f8_departamento_modifiedby" />
+  <EntityRelationship Name="lk_cr1f8_flujoaprobacinsolicitud_activestageid" />
+  <EntityRelationship Name="lk_cr1f8_flujoaprobacinsolicitud_createdby" />
+  <EntityRelationship Name="lk_cr1f8_flujoaprobacinsolicitud_modifiedby" />
+  <EntityRelationship Name="lk_cr1f8_flujoaprobacinsolicitud_processid" />
+  <EntityRelationship Name="lk_cr1f8_recurso_createdby" />
+  <EntityRelationship Name="lk_cr1f8_recurso_modifiedby" />
+  <EntityRelationship Name="lk_cr1f8_solicitudderecurso_createdby" />
+  <EntityRelationship Name="lk_cr1f8_solicitudderecurso_modifiedby" />
+  <EntityRelationship Name="organization_cr1f8_flujoaprobacinsolicitud" />
+  <EntityRelationship Name="owner_cr1f8_departamento" />
+  <EntityRelationship Name="owner_cr1f8_recurso" />
+  <EntityRelationship Name="owner_cr1f8_solicitudderecurso" />
+  <EntityRelationship Name="team_cr1f8_departamento" />
+  <EntityRelationship Name="team_cr1f8_recurso" />
+  <EntityRelationship Name="team_cr1f8_solicitudderecurso" />
+  <EntityRelationship Name="TransactionCurrency_cr1f8_Departamento" />
+  <EntityRelationship Name="TransactionCurrency_cr1f8_Recurso" />
+  <EntityRelationship Name="TransactionCurrency_cr1f8_SolicituddeRecurso" />
+  <EntityRelationship Name="user_cr1f8_departamento" />
+  <EntityRelationship Name="user_cr1f8_recurso" />
+  <EntityRelationship Name="user_cr1f8_solicitudderecurso" />
+</EntityRelationships>

@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{df6319cc-61e6-4623-8120-d10e34d8cf8b}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{e117e9d8-5959-4640-9b14-5aafc8e4c39a}" IsUserDefined="1" name="general_tab">
+          <labels>
+            <label description="General" languagecode="3082" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{eba550fd-7030-4b43-8613-5a0761458086}" name="Datos de la Solicitud">
+                  <labels>
+                    <label description="Datos de la Solicitud" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{9dccd103-c60f-4534-89ec-9c3a959355c3}">
+                        <labels>
+                          <label description="Código Solicitud" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_codigosolicitud" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="cr1f8_codigosolicitud" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2a0aa8fe-9e30-4843-acd0-910b32f645ce}">
+                        <labels>
+                          <label description="Propietario" languagecode="3082" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8f57485e-2abb-4386-87ec-a184f4d7f05b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Departamento Solicitante" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_departamentosolicitante" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cr1f8_departamentosolicitante" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{25aeca01-1f5a-4c47-b4cc-fa81771081ee}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Recurso Solicitado" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_recursosolicitado" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cr1f8_recursosolicitado" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{05505c99-dbf8-40c4-969e-765175008762}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Coste Total" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_costetotal" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="cr1f8_costetotal" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{db054c4a-1cc6-445c-a9a9-fe4ed57470eb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Fecha Límite Deseada" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_fechalimitedeseada" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="cr1f8_fechalimitedeseada" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="general_tab_section_3" id="34cf3acc-9175-4c15-8c15-ffe1ce1b8071" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Justificación y Negocio" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{c3b64a5a-df61-4e51-b0be-54f49f347f92}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Justificación de Negocio" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_justificaciondenegocio" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="cr1f8_justificaciondenegocio" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4dc8dbac-c390-45a8-a6e1-a4032cacc32b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Justificación ROI" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_justificacionroi" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="cr1f8_justificacionroi" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="general_tab_section_4" id="2d542231-1036-486e-b76f-62143ca947ee" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Gobernanza / Aprobación" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{8992052a-dd2b-4d8a-9d6b-acd7b8389faa}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Estado de Aprobación" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_estadodeaprobacion" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="cr1f8_estadodeaprobacion" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{194760e6-7d28-4673-9810-031980710992}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Aprobador Director" languagecode="3082" />
+                        </labels>
+                        <control id="cr1f8_aprobadordirector" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cr1f8_aprobadordirector" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{039634d2-cff0-48a5-a552-8f106c1ee1ba}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{ab5b04bd-4519-4631-af2a-042f0916905e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+            <cell id="{15d19892-e95c-4e79-9c9a-df7ddeccfb31}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+            <cell id="{aac44a2d-e28a-4244-bbbe-43e74e5e0d7b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{06c9a46e-c5e6-461c-b368-45e434805a41}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{2e8db51f-0904-4d7c-8264-2bb87eb5c27d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+            <cell id="{da593302-d5e6-4a18-a7fc-7e52b8c6f27b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+            <cell id="{15d1a07d-6c41-4c49-88fb-db94a568c8e6}" showlabel="false">
+              <labels>
+                <label description="" languagecode="3082" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Información" languagecode="3082" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Formulario para esta entidad." languagecode="3082" />
+    </Descriptions>
+  </systemform>
+</forms>

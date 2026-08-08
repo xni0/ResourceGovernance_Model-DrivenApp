@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{62c45670-f490-f111-8076-7c1e52376b67}" Name="Flujo Aprobación Solicitud" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/FlujoAprobacinSolicitud-62C45670-F490-F111-8076-7C1E52376B67.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>cr1f8_flujoaprobacinsolicitud</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <ModernFlowType>0</ModernFlowType>
+  <PrimaryEntity>cr1f8_SolicituddeRecurso</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="3082" description="Flujo Aprobación Solicitud" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{7009fa88-c915-46f8-be33-7e69bb339edd}">
+      <label languagecode="3082" description="Alta" />
+    </steplabels>
+    <steplabels id="{0a716f08-5112-433d-8e20-78687a36e3a8}">
+      <label languagecode="3082" description="Recurso Solicitado" />
+    </steplabels>
+    <steplabels id="{6be0b296-6c9d-4826-b094-f40235385455}">
+      <label languagecode="3082" description="Departamento Solicitante" />
+    </steplabels>
+    <steplabels id="{fbd5232c-d62b-4d01-bf3b-214a5ce08a43}">
+      <label languagecode="3082" description="Coste Total" />
+    </steplabels>
+    <steplabels id="{a96c3ea7-0641-4f23-a287-cb207ba35fb8}">
+      <label languagecode="3082" description="Evaluación" />
+    </steplabels>
+    <steplabels id="{7b83f539-25d3-497a-9521-b4e06ccd7a68}">
+      <label languagecode="3082" description="Justificación de Negocio" />
+    </steplabels>
+    <steplabels id="{b8d9b216-99f6-42d2-a278-00a4b015fcf5}">
+      <label languagecode="3082" description="Justificación ROI" />
+    </steplabels>
+    <steplabels id="{b406e36e-7bfc-405f-909d-958fd8e68b7e}">
+      <label languagecode="3082" description="Aprobación" />
+    </steplabels>
+    <steplabels id="{b1b4cb1b-5376-4661-9761-3f3553691398}">
+      <label languagecode="3082" description="Estado de Aprobación" />
+    </steplabels>
+    <steplabels id="{57060494-06a0-4d52-acfa-4d2488647ab8}">
+      <label languagecode="3082" description="Aprobador Director" />
+    </steplabels>
+    <steplabels id="{68c51d7d-d67a-49f9-a86f-60f1d66419a0}">
+      <label languagecode="3082" description="Nueva Fase" />
+    </steplabels>
+    <steplabels id="{2617eb4f-2c10-4de7-aaa8-fb8f784fd989}">
+      <label languagecode="3082" description="Estado de Aprobación" />
+    </steplabels>
+  </labels>
+</Workflow>

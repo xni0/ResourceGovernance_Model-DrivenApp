@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ffc7d7ce-2352-4f88-a369-dfbb0370580a}</savedqueryid>
+    <layoutxml>
+      <grid name="cr1f8_departamentos" jump="cr1f8_nombredeldepartamento" select="1" icon="1" preview="1">
+        <row name="cr1f8_departamento" id="cr1f8_departamentoid">
+          <cell name="cr1f8_nombredeldepartamento" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cr1f8_departamento">
+          <attribute name="cr1f8_departamentoid" />
+          <attribute name="cr1f8_nombredeldepartamento" />
+          <attribute name="createdon" />
+          <order attribute="cr1f8_nombredeldepartamento" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Vista asociada de Departamento" languagecode="3082" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

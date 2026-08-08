@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr1f8_AgentedeGestindeRecursos.topic.Search">
+  <componenttype>9</componenttype>
+  <description>Cree respuestas generativas a partir de fuentes de conocimientos.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Potenciación de la conversación</name>
+  <parentbotid>
+    <schemaname>cr1f8_AgentedeGestindeRecursos</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

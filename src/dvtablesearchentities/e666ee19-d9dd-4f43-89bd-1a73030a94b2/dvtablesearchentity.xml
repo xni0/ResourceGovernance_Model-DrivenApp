@@ -1,0 +1,10 @@
+<dvtablesearchentity dvtablesearchentityid="e666ee19-d9dd-4f43-89bd-1a73030a94b2">
+  <dvtablesearch>
+    <dvtablesearchid>f194e4d1-c5fc-4c30-b37c-d7a4257484ea</dvtablesearchid>
+  </dvtablesearch>
+  <entitylogicalname>cr1f8_solicitudderecurso</entitylogicalname>
+  <iscustomizable>0</iscustomizable>
+  <name>cr1f8_SolicituddeRecurso</name>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearchentity>

@@ -1,0 +1,278 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "cr1f8_sharedcommondataserviceforapps_27a82"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      },
+      "shared_approvals": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "cr1f8_sharedapprovals_6486b"
+        },
+        "api": {
+          "name": "shared_approvals"
+        }
+      },
+      "shared_office365": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "cr1f8_sharedoffice365_d5b28"
+        },
+        "api": {
+          "name": "shared_office365"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "Cuando_se_agrega,_modifica_o_elimina_una_fila": {
+          "metadata": {
+            "operationMetadataId": "ab20654d-fd7d-494c-b61f-a49369a1d5de"
+          },
+          "type": "OpenApiConnectionWebhook",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "SubscribeWebhookTrigger",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "subscriptionRequest/message": 1,
+              "subscriptionRequest/entityname": "cr1f8_solicitudderecurso",
+              "subscriptionRequest/scope": 4
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "Condición": {
+          "actions": {
+            "Iniciar_y_esperar_una_aprobación": {
+              "runAfter": {},
+              "metadata": {
+                "operationMetadataId": "8492d532-8b2e-45d1-af94-c6ebd0ed9fc0"
+              },
+              "type": "OpenApiConnectionWebhook",
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_approvals",
+                  "operationId": "StartAndWaitForAnApproval",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals"
+                },
+                "parameters": {
+                  "approvalType": "Basic",
+                  "WebhookApprovalCreationInput/title": "Aprobación de Solicitud de Recurso",
+                  "WebhookApprovalCreationInput/assignedTo": "lvidall01@educastillalamancha.es;",
+                  "WebhookApprovalCreationInput/enableNotifications": true,
+                  "WebhookApprovalCreationInput/enableReassignment": true
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "Condición_2": {
+              "actions": {
+                "Actualizar_una_fila": {
+                  "runAfter": {},
+                  "metadata": {
+                    "operationMetadataId": "b87024d4-b8af-4068-8bae-e8182fa65e09"
+                  },
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_commondataserviceforapps",
+                      "operationId": "UpdateOnlyRecord",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                    },
+                    "parameters": {
+                      "entityName": "cr1f8_solicitudderecursos",
+                      "recordId": "@triggerOutputs()?['body/cr1f8_solicitudderecursoid']",
+                      "item/cr1f8_estadodeaprobacion": 582230002
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                },
+                "Obtener_una_fila_por_id": {
+                  "runAfter": {
+                    "Actualizar_una_fila": [
+                      "Succeeded"
+                    ]
+                  },
+                  "metadata": {
+                    "operationMetadataId": "5046931e-97be-4fb6-83b7-9f840c5ee46c"
+                  },
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_commondataserviceforapps",
+                      "operationId": "GetItem",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                    },
+                    "parameters": {
+                      "entityName": "systemusers",
+                      "recordId": "@outputs('Actualizar_una_fila')?['body/_createdby_value']"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                },
+                "Enviar_correo_electrónico_(V2)": {
+                  "runAfter": {
+                    "Obtener_una_fila_por_id": [
+                      "Succeeded"
+                    ]
+                  },
+                  "metadata": {
+                    "operationMetadataId": "8ce4a7b9-fa6b-4f40-a400-52e2a514bec1"
+                  },
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "host": {
+                      "connectionName": "shared_office365",
+                      "operationId": "SendEmailV2",
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                    },
+                    "parameters": {
+                      "emailMessage/To": "@outputs('Obtener_una_fila_por_id')?['body/internalemailaddress']",
+                      "emailMessage/Subject": "[APROBADO] Tu solicitud de recurso",
+                      "emailMessage/Body": "<p>Hola,<br>\n<br>\nTu solicitud de recurso ha sido aprobada por la dirección.<br>\n<br>\nUn saludo,<br>\n<br>\nSistema de Gestión de Recursos</p>",
+                      "emailMessage/Importance": "Normal"
+                    },
+                    "authentication": "@parameters('$authentication')"
+                  }
+                }
+              },
+              "runAfter": {
+                "Iniciar_y_esperar_una_aprobación": [
+                  "Succeeded"
+                ]
+              },
+              "else": {
+                "actions": {
+                  "Actualizar_una_fila_2": {
+                    "runAfter": {},
+                    "metadata": {
+                      "operationMetadataId": "4a88bf81-d960-417c-b011-3561d5f8b105"
+                    },
+                    "type": "OpenApiConnection",
+                    "inputs": {
+                      "host": {
+                        "connectionName": "shared_commondataserviceforapps",
+                        "operationId": "UpdateOnlyRecord",
+                        "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                      },
+                      "parameters": {
+                        "entityName": "cr1f8_solicitudderecursos",
+                        "recordId": "@triggerOutputs()?['body/cr1f8_solicitudderecursoid']",
+                        "item/cr1f8_estadodeaprobacion": 582230003
+                      },
+                      "authentication": "@parameters('$authentication')"
+                    }
+                  },
+                  "Obtener_una_fila_por_id_2": {
+                    "runAfter": {
+                      "Actualizar_una_fila_2": [
+                        "Succeeded"
+                      ]
+                    },
+                    "metadata": {
+                      "operationMetadataId": "2319ebfb-f18c-4809-8a46-41154d7ec099"
+                    },
+                    "type": "OpenApiConnection",
+                    "inputs": {
+                      "host": {
+                        "connectionName": "shared_commondataserviceforapps",
+                        "operationId": "GetItem",
+                        "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+                      },
+                      "parameters": {
+                        "entityName": "systemusers",
+                        "recordId": "@outputs('Actualizar_una_fila_2')?['body/_createdby_value']"
+                      },
+                      "authentication": "@parameters('$authentication')"
+                    }
+                  },
+                  "Aplicar_a_cada_uno": {
+                    "foreach": "@outputs('Iniciar_y_esperar_una_aprobación')?['body/responses']",
+                    "actions": {
+                      "Enviar_correo_electrónico_(V2)_2": {
+                        "runAfter": {},
+                        "metadata": {
+                          "operationMetadataId": "8a201135-2905-4222-982d-c182c5be820b"
+                        },
+                        "type": "OpenApiConnection",
+                        "inputs": {
+                          "host": {
+                            "connectionName": "shared_office365",
+                            "operationId": "SendEmailV2",
+                            "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365"
+                          },
+                          "parameters": {
+                            "emailMessage/To": "@outputs('Obtener_una_fila_por_id_2')?['body/internalemailaddress']",
+                            "emailMessage/Subject": "[RECHAZADO] Tu solicitud de recurso",
+                            "emailMessage/Body": "<p>Hola,<br>\n<br>\nTu solicitud de recurso ha sido rechazada por la dirección.<br>\n<br>\nComentarios del aprobador: @{items('Aplicar_a_cada_uno')?['comments']}<br>\n<br>\nUn saludo,<br>\n<br>\nSistema de Gestión de Recursos</p>",
+                            "emailMessage/Importance": "Normal"
+                          },
+                          "authentication": "@parameters('$authentication')"
+                        }
+                      }
+                    },
+                    "runAfter": {
+                      "Obtener_una_fila_por_id_2": [
+                        "Succeeded"
+                      ]
+                    },
+                    "metadata": {
+                      "operationMetadataId": "946907c6-e7d1-431d-bc2c-9406bbaa7074"
+                    },
+                    "type": "Foreach"
+                  }
+                }
+              },
+              "expression": {
+                "equals": [
+                  "@outputs('Iniciar_y_esperar_una_aprobación')?['body/outcome']",
+                  "Approve"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "dfbe9ef2-0fa1-4d13-9e64-4266d92cba4e"
+              },
+              "type": "If"
+            }
+          },
+          "runAfter": {},
+          "expression": {
+            "greaterOrEquals": [
+              "@triggerOutputs()?['body/cr1f8_costetotal']",
+              500
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "df59a1ef-42a9-48a3-ad52-9e64c068f602"
+          },
+          "type": "If"
+        }
+      }
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

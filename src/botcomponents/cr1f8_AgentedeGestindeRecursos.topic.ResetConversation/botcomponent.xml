@@ -1,0 +1,10 @@
+<botcomponent schemaname="cr1f8_AgentedeGestindeRecursos.topic.ResetConversation">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Restablecer conversación</name>
+  <parentbotid>
+    <schemaname>cr1f8_AgentedeGestindeRecursos</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

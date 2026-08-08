@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr1f8_AgentedeGestindeRecursos.topic.SolicituddeRecurso_lnbWw1LGNpmf6OVTrdqcM">
+  <componenttype>16</componenttype>
+  <description>Este fuente de conocimientos responde a las preguntas que se encuentran en los elementos de Dataverse siguientes: Solicitud de Recurso</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Solicitud de Recurso</name>
+  <parentbotid>
+    <schemaname>cr1f8_AgentedeGestindeRecursos</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

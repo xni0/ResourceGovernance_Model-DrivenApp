@@ -1,0 +1,4 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: DataverseStructuredSearchSource
+  skillConfiguration: SolicituddeRecurso_DK6_UD07Y7wEJH50HRFhj

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{a6c54cbb-9562-4285-b278-f1d3bc0cf99d}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cr1f8_codigosolicitud" select="1" icon="1" preview="1">
+        <row name="result" id="cr1f8_solicitudderecursoid">
+          <cell name="cr1f8_codigosolicitud" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cr1f8_solicitudderecurso">
+          <attribute name="cr1f8_solicitudderecursoid" />
+          <attribute name="cr1f8_codigosolicitud" />
+          <attribute name="createdon" />
+          <order attribute="cr1f8_codigosolicitud" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="cr1f8_codigosolicitud" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Búsqueda rápida de Solicitudes de Recursos activos" languagecode="3082" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

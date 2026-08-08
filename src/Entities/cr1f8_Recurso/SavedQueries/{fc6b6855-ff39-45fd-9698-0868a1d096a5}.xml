@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{fc6b6855-ff39-45fd-9698-0868a1d096a5}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cr1f8_nombredelrecurso" select="1" icon="1" preview="1">
+        <row name="result" id="cr1f8_recursoid">
+          <cell name="cr1f8_nombredelrecurso" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cr1f8_recurso">
+          <attribute name="cr1f8_recursoid" />
+          <attribute name="cr1f8_nombredelrecurso" />
+          <attribute name="createdon" />
+          <order attribute="cr1f8_nombredelrecurso" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Recursos inactivo" languagecode="3082" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

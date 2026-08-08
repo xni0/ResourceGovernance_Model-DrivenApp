@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{76d3ec11-316e-4bdb-a06a-6073c15d587b}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{7009fa88-c915-46f8-be33-7e69bb339edd}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{cdac95bb-9c23-4db0-bf06-469b74e13f3b}">
+          <labels>
+            <label description="Alta" languagecode="3082" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{832ede94-163f-cbdb-4ded-d1e312ee695f}" name="StageStep3_section1" labelid="{14f5ea31-ec26-4060-ae0b-da4ae0294481}">
+                  <labels>
+                    <label description="Alta" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{0a716f08-5112-433d-8e20-78687a36e3a8}" showlabel="true" visible="true" labelid="{6dca1c46-9faa-41c0-b931-69759aaef643}">
+                        <labels>
+                          <label description="Recurso Solicitado" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_recursosolicitado" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="cr1f8_recursosolicitado" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6be0b296-6c9d-4826-b094-f40235385455}" showlabel="true" visible="true" labelid="{bacfa504-ded8-4753-b22c-54f0eb92205c}">
+                        <labels>
+                          <label description="Departamento Solicitante" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_departamentosolicitante" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="cr1f8_departamentosolicitante" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fbd5232c-d62b-4d01-bf3b-214a5ce08a43}" showlabel="true" visible="true" labelid="{ce8bc04a-40ff-4434-af26-271573bfa02b}">
+                        <labels>
+                          <label description="Coste Total" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_costetotal" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="cr1f8_costetotal" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{a96c3ea7-0641-4f23-a287-cb207ba35fb8}" name="StageStep11" locklevel="0" expanded="true" visible="false" labelid="{a00d1fbe-d7be-496a-abf7-b03d68230e79}">
+          <labels>
+            <label description="Evaluación" languagecode="3082" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{339a8281-7a8b-d5e0-4ee0-0dd5d379a54d}" name="StageStep11_section1" labelid="{3eb74332-6506-414f-89ed-30433b37b53e}">
+                  <labels>
+                    <label description="Evaluación" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7b83f539-25d3-497a-9521-b4e06ccd7a68}" showlabel="true" visible="true" labelid="{2f2a4e1d-91b3-4acd-b5a3-ad2e61f0cab5}">
+                        <labels>
+                          <label description="Justificación de Negocio" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_justificaciondenegocio" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="cr1f8_justificaciondenegocio" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b8d9b216-99f6-42d2-a278-00a4b015fcf5}" showlabel="true" visible="true" labelid="{24de8924-fb9f-41b6-ba7b-2a526436c49b}">
+                        <labels>
+                          <label description="Justificación ROI" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_justificacionroi" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="cr1f8_justificacionroi" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{b406e36e-7bfc-405f-909d-958fd8e68b7e}" name="StageStep17" locklevel="0" expanded="true" visible="false" labelid="{2125b1f2-c8ec-4612-bf4c-75e9e84ecff5}">
+          <labels>
+            <label description="Aprobación" languagecode="3082" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{27401465-8192-8f3e-158d-2fef759ba0b4}" name="StageStep17_section1" labelid="{66515106-5fae-49be-971b-23b0cc640d91}">
+                  <labels>
+                    <label description="Aprobación" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b1b4cb1b-5376-4661-9761-3f3553691398}" showlabel="true" visible="true" labelid="{d48d0368-79a3-4e2d-b932-26ed0cfaf8c8}">
+                        <labels>
+                          <label description="Estado de Aprobación" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_estadodeaprobacion" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="cr1f8_estadodeaprobacion" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{57060494-06a0-4d52-acfa-4d2488647ab8}" showlabel="true" visible="true" labelid="{9693bccf-1bc4-4597-a051-2556d0b0e20c}">
+                        <labels>
+                          <label description="Aprobador Director" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_aprobadordirector" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="cr1f8_aprobadordirector" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{68c51d7d-d67a-49f9-a86f-60f1d66419a0}" name="StageStep23" locklevel="0" expanded="true" visible="false" labelid="{4f9c870c-1c82-441c-93f8-2c2bbddcdb76}">
+          <labels>
+            <label description="Nueva Fase" languagecode="3082" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{623239db-4e54-4f4a-1baa-3d2ead6581bc}" name="StageStep23_section1" labelid="{d7b8211c-f1a9-4c99-a007-dcd80badf97e}">
+                  <labels>
+                    <label description="Nueva Fase" languagecode="3082" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{2617eb4f-2c10-4de7-aaa8-fb8f784fd989}" showlabel="true" visible="true" labelid="{c8e1fc6e-fc0e-4299-82b1-c2868e7bf7c8}">
+                        <labels>
+                          <label description="Estado de Aprobación" languagecode="3082" />
+                        </labels>
+                        <control id="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud:cr1f8_estadodeaprobacion" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="cr1f8_estadodeaprobacion" relationship="bpf_cr1f8_solicitudderecurso_cr1f8_flujoaprobacinsolicitud" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Información" languagecode="3082" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Formulario para esta entidad." languagecode="3082" />
+    </Descriptions>
+  </systemform>
+</forms>

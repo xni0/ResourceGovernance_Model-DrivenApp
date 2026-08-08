@@ -1,0 +1,10 @@
+<mcpserver name="cr1f8_ResourceGovernancePortal_MCPServer">
+  <description>MCP Server for app Resource Governance Portal</description>
+  <displayname>Resource Governance Portal MCP Server</displayname>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <isremote>0</isremote>
+  <serverurl>https://agent365.svc.cloud.microsoft/mcp/environments/7cf1169f-2abc-e3cf-8f6f-eb8045309e5d/servers/cr1f8_ResourceGovernancePortal_MCPServer</serverurl>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</mcpserver>
